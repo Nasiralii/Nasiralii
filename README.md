@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Nasir Ali 👋
 
-<!--
-**Nasiralii/Nasiralii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer & CRM Automation Specialist** · Riyadh 🇸🇦
 
-Here are some ideas to get you started:
+I build production web apps with **Next.js, TypeScript and PostgreSQL**, and connect them to CRMs (**Zoho, GoHighLevel**) to automate sales and operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech stack
+
+**Frontend:** React · Next.js · TypeScript · Angular · Vue · Tailwind CSS
+**Backend:** Node.js · PostgreSQL · REST APIs · Socket.io
+**DevOps:** Docker · AWS (EC2) · Vercel · CI/CD
+**CRM & Automation:** Zoho CRM · GoHighLevel · Workflows · Lead capture & routing
+**Marketing:** Google Ads · Meta Ads
+
+### 🚀 What I build
+
+- **Marketplace platforms** — bidding, payments, admin dashboards and real-time messaging (Next.js, TypeScript, PostgreSQL, Docker, AWS)
+- **CRM integrations** — syncing website registrations and leads into Zoho CRM / GoHighLevel with automated follow-ups
+- **Business & portfolio websites** — fast, responsive Next.js sites deployed on Vercel
+- **E-commerce & web apps** — React / TypeScript storefronts and dashboards
+
+### 🤝 Let's connect
+
+[LinkedIn](https://linkedin.com/in/itsnasirali) · [X / Twitter](https://x.com/NasirAl14875768)
+
+💼 Open to full-stack and CRM automation opportunities in Saudi Arabia.
