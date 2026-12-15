@@ -8,11 +8,11 @@ I build production web apps with **Next.js, TypeScript and PostgreSQL**, and con
 
 ### 🛠 Tech stack
 
-**Frontend:** React · Next.js · TypeScript · Angular · Vue · Tailwind CSS
-**Backend:** Node.js · PostgreSQL · REST APIs · Socket.io
-**DevOps:** Docker · AWS (EC2) · Vercel · CI/CD
-**CRM & Automation:** Zoho CRM · GoHighLevel · Workflows · Lead capture & routing
-**Marketing:** Google Ads · Meta Ads
+- **Frontend:** React · Next.js · TypeScript · Angular · Vue · Tailwind CSS
+- **Backend:** Node.js · PostgreSQL · REST APIs · Socket.io
+- **DevOps:** Docker · AWS (EC2) · Vercel · CI/CD
+- **CRM & Automation:** Zoho CRM · GoHighLevel · Workflows · Lead capture & routing
+- **Marketing:** Google Ads · Meta Ads
 
 ### 🚀 What I build
 
